@@ -217,6 +217,13 @@
 - id: resource_nav
   title: 🧭 资源导航
   items:
+    - id: resource-planet
+      href: https://resources.packscena.com/
+      label: 资料星球 · 学习与创作资料
+      tags:
+        - 学习
+        - 创作
+        - 夸克网盘
     - id: iui-su
       href: https://iui.su/
       label: 不死鸟 · 优质资源分享
